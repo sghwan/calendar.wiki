@@ -3,6 +3,8 @@
 * git저장소 만들기 및 github와 연동 
 * 테스트용 파일 만들어서 프로젝트 실행 및 github에 push
 
-## 2. 프로젝트 시작전 practice
+## 2. 프로젝트 practice
 * <img width="72" alt="image" src="https://user-images.githubusercontent.com/78450157/194191552-4a532953-6c45-4954-975e-00c4516216fc.png"> 달력 출력
 * 입력 받은 값을 통해 미션 연산 수행 -> 응용: 입력 받은 값(달)에 최대 일수 구하기
+* 샘플 달력을 출력하는 코드와 최대 일수 구하는 코드를 각각 함수로 분리
+* 반복해서 최대 일수를 출력하는 코드로 수정
